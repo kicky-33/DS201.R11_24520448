@@ -1,0 +1,4 @@
+﻿group,id,source,reference,prediction,rougeL
+điểm cao,1923,do n't worry .,đừng lo lắng .,đừng lo lắng .,1.0
+trung vị,983,"long wavelengths have low energies , while short wavelengths have high energies .","bước sóng dài có năng lượng thấp , còn bước sóng ngắn có năng lượng cao .","nhiều thời gian rất nhiều lượng , , , , , , có có nhiều lượng .",0.29411764705882354
+điểm thấp,65,v - pop prince 's documentary soundtrack among global music charts,nhạc phim tài liệu của hoàng tử v-pop lọt vào các bảng xếp hạng âm nhạc toàn cầu,<unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .,0.0
